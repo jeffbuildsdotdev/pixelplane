@@ -1,0 +1,69 @@
+[
+  {
+    "number": "DL 1234",
+    "callSign": "DAL1234",
+    "status": "EnRoute",
+    "codeshareStatus": "IsOperator",
+    "isCargo": false,
+    "departure": {
+      "airport": {
+        "icao": "KMCO",
+        "iata": "MCO",
+        "name": "Orlando Intl",
+        "shortName": "Orlando",
+        "municipalityName": "Orlando",
+        "countryCode": "US",
+        "timeZone": "America/New_York"
+      },
+      "scheduledTime": {
+        "utc": "2026-08-23T18:00:00Z",
+        "local": "2026-08-23T14:00:00+04:00"
+      },
+      "revisedTime": {
+        "utc": "2026-08-23T18:20:00Z",
+        "local": "2026-08-23T14:20:00+04:00"
+      },
+      "runwayTime": {
+        "utc": "2026-08-23T18:22:00Z",
+        "local": "2026-08-23T14:22:00+04:00"
+      },
+      "terminal": "B",
+      "checkInDesk": "700-720",
+      "gate": "73",
+      "quality": ["Basic", "Live"]
+    },
+    "arrival": {
+      "airport": {
+        "icao": "KATL",
+        "iata": "ATL",
+        "name": "Hartsfield-Jackson Atlanta Intl",
+        "shortName": "Atlanta",
+        "municipalityName": "Atlanta",
+        "countryCode": "US",
+        "timeZone": "America/New_York"
+      },
+      "scheduledTime": {
+        "utc": "2026-08-23T19:30:00Z",
+        "local": "2026-08-23T15:30:00+04:00"
+      },
+      "revisedTime": {
+        "utc": "2026-08-23T19:50:00Z",
+        "local": "2026-08-23T15:50:00+04:00"
+      },
+      "terminal": "S",
+      "baggageBelt": "4",
+      "quality": ["Basic", "Live"]
+    },
+    "lastUpdatedUtc": "2026-08-23T18:45:00Z",
+    "aircraft": {
+      "reg": "N123DL",
+      "modeS": "A1B2C3",
+      "model": "Airbus A321"
+    },
+    "airline": {
+      "name": "Delta Air Lines",
+      "iata": "DL",
+      "icao": "DAL"
+    }
+  }
+]
